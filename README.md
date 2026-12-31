@@ -86,9 +86,19 @@ O registro das tarefas é diferente: guarda os pedidos, os comandos e os resulta
 - A busca e as auditorias apontam suspeitas e podem errar. Elas não substituem a revisão de um profissional.
 - O registro ajuda a provar o que aconteceu, mas a validade jurídica depende de cada caso.
 
+## Planos
+
+| Plano | Preço | O que inclui |
+| --- | --- | --- |
+| Grátis | R$ 0 | 1 agente, sem o aplicativo |
+| Pro | R$ 39 por mês ou R$ 390 por ano | Agentes sem limite, aplicativo e 1 pessoa |
+| Equipe | R$ 129 por mês ou R$ 1.290 por ano | Tudo do Pro e até 5 pessoas |
+
+Toda conta começa com 14 dias de teste grátis, com até 2 agentes. A assinatura dos planos pagos ainda não está aberta.
+
 ## Situação
 
-O Lavra está em testes, e o cadastro ainda não está aberto ao público. A conexão com o Claude Code está em uso; a do Codex ainda precisa de testes no dia a dia.
+O Lavra está em testes, e o cadastro é por convite. Para pedir um, escreva para admin@mesapra2.com. Quem já tem conta entra em [lavra.mesapra2.com](https://lavra.mesapra2.com). A conexão com o Claude Code está em uso; a do Codex ainda precisa de testes no dia a dia.
 
 - [Página do projeto](https://mesapra2.com/lavra/)
 - [Termos de uso](https://mesapra2.com/lavra/termos/)
