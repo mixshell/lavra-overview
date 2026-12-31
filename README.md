@@ -98,7 +98,7 @@ Toda conta começa com 14 dias de teste grátis, com até 2 agentes. A assinatur
 
 ## Situação
 
-O Lavra está em testes, e o cadastro é por convite. Para pedir um, escreva para admin@mesapra2.com. Quem já tem conta entra em [lavra.mesapra2.com](https://lavra.mesapra2.com). A conexão com o Claude Code está em uso; a do Codex ainda precisa de testes no dia a dia.
+O Lavra está em testes, e o cadastro está aberto. Crie sua conta em [lavra.mesapra2.com](https://lavra.mesapra2.com) com e-mail e senha e confirme com o código que chega no seu e-mail. Dúvidas: admin@mesapra2.com. A conexão com o Claude Code está em uso; a do Codex ainda precisa de testes no dia a dia.
 
 - [Página do projeto](https://mesapra2.com/lavra/)
 - [Termos de uso](https://mesapra2.com/lavra/termos/)
