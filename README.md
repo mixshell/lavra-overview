@@ -1,3 +1,5 @@
+<img src="logo.png" alt="Logo do Lavra" width="96">
+
 # Lavra
 
 > O registro do que seus agentes de inteligência artificial fazem.
@@ -22,10 +24,31 @@ O Lavra guarda esse histórico, aplica as regras que você escolhe e mostra o qu
 - **Regras e permissões:** você escolhe o que o agente não pode fazer e o que precisa da sua aprovação, pelo celular ou pelo computador.
 - **Busca de projetos:** um comando encontra os projetos do computador e aponta falhas, como senhas no código, arquivos sem proteção e falta de testes.
 - **Auditorias prontas:** segurança, login e permissões, privacidade e LGPD, erros, banco de dados, velocidade e outras.
+- **Ata da tarefa:** um resumo do que foi feito, em que cada item aponta para os registros que o comprovam.
+- **Conferência:** a IA relê cada falha apontada e diz se ela é real, incerta ou alarme falso.
 - **Prova de integridade:** o histórico é encadeado e assinado. Uma alteração posterior quebra a sequência e aparece na conferência.
-- **Terminal:** o comando `lavra` abre um painel, e `/lavra` responde dentro do Claude Code.
+- **Terminal:** o comando `lavra` abre um painel para usar pelo teclado, e `/lavra` responde dentro do Claude Code.
+- **Temas:** claro, escuro, tradicional, empreendedor, espacial e Matrix, ou o padrão do sistema.
+
+Auditorias, atas e conferências usam a IA que você já assina, no seu computador. O servidor do Lavra não chama nenhuma IA.
 
 ![Auditorias prontas do Lavra](auditorias.png)
+
+## Onde funciona
+
+| Sistema | Como conectar | Situação |
+| --- | --- | --- |
+| Mac e Linux | Um comando no Terminal | Em uso com o Claude Code |
+| Windows | Um comando no PowerShell | Em testes |
+| Celular | Aplicativo instalado pelo navegador | Em testes |
+
+O computador precisa do Python 3.9 ou mais novo. A busca de projetos também precisa do git.
+
+O comando de instalação aparece na tela do Lavra depois que você cria a conta, porque ele leva um código seu, de uso único. Por isso não há um arquivo para baixar aqui.
+
+## Atualizações
+
+O painel avisa quando há uma versão nova. Ela só é instalada com a sua confirmação, por `lavra atualizar`. O Lavra confere os arquivos antes de trocar e guarda a versão anterior, para desfazer se algo falhar.
 
 ## Como funciona
 
